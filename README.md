@@ -83,7 +83,7 @@ Key findings:
 
 Example output of the linear autoencoder on test data, with the noisy input, the true rate and the denoised (filtered) output:
 
-![Linear autoencoder output](images/linear_ae_denoised.png)
+![Linear autoencoder output](Images/linear_ae_denoised.png)
 
 ### Part 2: Additional experiments (U-Net and U-Net + EMD)
 
@@ -91,13 +91,13 @@ These models were developed separately from the paper and are not part of its qu
 
 | U-Net | U-Net + EMD |
 |---|---|
-| ![U-Net output](images/unet_denoised.png) | ![U-Net + EMD output](images/unet_emd_denoised.png) |
+| ![U-Net output](Images/unet_denoised.png) | ![U-Net + EMD output](Images/unet_emd_denoised.png) |
 
 Both models follow the true rate closely at every level. The U-Net + EMD output is slightly smoother, because EMD removes some of the high-frequency fluctuation left by the U-Net.
 
 **Comparison of standard deviation.** In a separate run, the standard deviation of each method's output was compared at every rate, including the classical PCA and EMD methods as baselines:
 
-![Standard deviation comparison](images/std_comparison.png)
+![Standard deviation comparison](Images/std_comparison.png)
 
 - The U-Net and U-Net + EMD reduced the noise far more than PCA or EMD at every rate.
 - Compared with the linear autoencoder, the U-Net models did better at 0.0 and 0.3 °/s, where the linear autoencoder was weakest, while the linear autoencoder remained best at −0.4 and 0.6 °/s.
@@ -132,10 +132,10 @@ pip install torch numpy pandas scikit-learn matplotlib openpyxl EMD-signal
 
 ## Authors
 
-- **K. Sathvik Kamath**, College of Engineering Trivandrum
-- **M. Lekshmi Nair**, College of Engineering Trivandrum: [GitHub](https://github.com/your-username) · [LinkedIn](https://www.linkedin.com/in/your-profile)
-- **Rinu Chacko**, ISRO Inertial Systems Unit
-- **Ameenudeen P. E.**, College of Engineering Trivandrum
+- **K. Sathvik Kamath**
+- **M. Lekshmi Nair**: [GitHub](https://github.com/your-username) · [LinkedIn](https://www.linkedin.com/in/your-profile)
+- **Rinu Chacko**
+- **Ameenudeen P. E.**
 
 ## Tech stack
 
